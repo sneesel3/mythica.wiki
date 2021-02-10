@@ -1,6 +1,6 @@
 # Mythica contains 33 mods, many of which have been configured to make the pack more exciting!
 
-## Here is the full list of mods included in the pack:**
+## Here is the full list of mods included in the pack:
 
 1. Kiwi [library mod]
 2. AmbientSounds 3
